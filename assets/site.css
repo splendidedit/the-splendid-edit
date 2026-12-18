@@ -534,6 +534,38 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   margin: 2em 0;
   border: 0;
 }
+.prose .article-facts {
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  padding: 16px 0 6px;
+  margin: 1.8em 0 2em;
+}
+.prose .article-facts-title {
+  font-family: var(--cond);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.prose .article-facts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 28px;
+  margin-top: 12px;
+}
+.prose .article-fact-label {
+  font-family: var(--cond);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #666;
+}
+.prose .article-fact-value {
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.25;
+}
 .is-missing { background: transparent; }
 
 /* Simple pages, authors, policies */
@@ -736,7 +768,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 @media (max-width: 560px) {
-  .city-list, .footer-grid { grid-template-columns: 1fr; }
+  .city-list, .footer-grid, .prose .article-facts-grid { grid-template-columns: 1fr; }
   .footer-base { flex-direction: column; }
   .portrait-card h3 { font-size: 26px; }
 }
