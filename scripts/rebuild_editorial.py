@@ -833,8 +833,8 @@ def pick(catalog: dict[str, dict], slugs: list[str], category: str | None, n: in
 
 def render_home(catalog: dict[str, dict]) -> str:
     used: set[str] = set()
-    lead = pick(catalog, ["chanel-aw26-blazy-grand-palais", "cannes-2026-best-dressed-red-carpet"], "fashion", 1, used)[0]
-    sides = pick(catalog, ["schiaparelli-va-fashion-becomes-art", "villa-sant-andrea-casa-marina-taormina", "hinoki-silence-tokyo"], None, 2, used)
+    lead = pick(catalog, ["chanel-metiers-dart-2027-rome-palazzo-farnese", "chanel-aw26-blazy-grand-palais", "cannes-2026-best-dressed-red-carpet"], "fashion", 1, used)[0]
+    sides = pick(catalog, ["alexander-mcqueen-virginia-burlina-creative-director", "villa-sant-andrea-casa-marina-taormina", "schiaparelli-va-fashion-becomes-art", "hinoki-silence-tokyo"], None, 2, used)
     bands = [
         ("Style", "/fashion/", "fashion", ["dior-anderson-tuileries-aw26", "saint-laurent-winter-2026-vaccarello-paris", "prada-ss27-clarity-milan"]),
         ("Beauty", "/beauty/", "beauty", ["gucci-loreal-beauty-license", "seoul-beauty-fashion-week-ready", "myeongdong-lienjang-skin"]),
